@@ -5,7 +5,7 @@
 > Weekly meeting notes stay in the log at the bottom (newest first).  
 > Long writing goes in `course/`, `blueprint-schema-v0.md`, `student/`, not here.
 
-- **Updated**: 2026-10-19
+- **Updated**: 2026-11-05
 - **Target venue**: **CHI PLAY 2027 WiP**（CfP 未出，截稿/会期 **待核对**）；期刊线 CoDesign 保留
 - **Owners**: Instructor (Xingchen) + Josie — both may edit; keep next steps ≤3
 
@@ -32,7 +32,7 @@ Independent study + engine research: structured **blueprint** as shared design l
 |------|---------|
 | 🟠 High | Fall 2026 course running; theory aimed at **CHI PLAY 2027 WiP** + journal track **CoDesign** |
 
-This week: Week 07 — stabilize review + polish exam prototype; milestone human/AI note; prep Weeks 9–10 adult tests. IRB TBD → submit. **No research playtests until consent/IRB. No minors.**
+This week: Week 08 — Josie written plan (eval baselines + system viz); clarify 沈老师 midterm/final deliverables; Xingchen systems-theory notes (resources/boundaries). Tangible demo first; papers later. IRB TBD → submit. **No research playtests until consent/IRB. No minors.**
 
 ---
 
@@ -41,7 +41,7 @@ This week: Week 07 — stabilize review + polish exam prototype; milestone human
 | Area | Status | Notes |
 |------|:------:|-------|
 | Course site + Pages | ✅ | https://xingchen-ian.github.io/AI_GameCreator/ |
-| Syllabus / studio | 🟡 | Week 07 notes live: positioning · exam prototype · next build |
+| Syllabus / studio | 🟡 | Week 08 notes live: eval baselines · system viz · midterm (syllabus MI deferred) |
 | Blueprint schema v0 | 🟡 | `blueprint-schema-v0.md` + sailing sample |
 | Theoretical framework | 🟡 | `course/theoretical-framework.md` |
 | Student engine / report | 🟡 | Josie owns `student/`; *Boil an Egg* is the Week 01 pipeline game |
@@ -54,9 +54,9 @@ This week: Week 07 — stabilize review + polish exam prototype; milestone human
 
 ## Next steps (≤3)
 
-1. **Josie · Week 07**: finish review-module debug + exam-prototype polish; notify when re-checkable.
-2. **Xingchen · milestone note**: short human/AI boundary write-up; optional second themed demo.
-3. **IRB + Weeks 9–10**: submit usability packet; after midterm, adult playtests only with consent/IRB. No minors.
+1. **Josie · this weekend**: written plan (3 baselines + 4 dimensions + system-viz directions); clarify 沈老师 midterm/final deliverables and sync.
+2. **Xingchen · systems theory**: notes on resources / boundaries / multi-loops for the question framework.
+3. **Together · next week**: discuss after the written doc; keep semester scope = tangible demo + basic eval data (no Blueprint node editing).
 
 ---
 
@@ -69,11 +69,13 @@ This week: Week 07 — stabilize review + polish exam prototype; milestone human
 | Week 03 studio | `course/studio/week-03.html` |
 | Week 06 studio | `course/studio/week-06.html` |
 | Week 07 studio | `course/studio/week-07.html` |
+| Week 08 studio | `course/studio/week-08.html` |
 | Math-quiz prototype | `student/tests/saturday-math-quiz/` |
 | Week 02 notes | `shared/meeting-notes/2026-09-14-week02-meeting.md` |
 | Week 03 notes | `shared/meeting-notes/2026-09-14-week03-meeting.md` |
 | Week 06 notes | `shared/meeting-notes/2026-10-12-week06-meeting.md` |
 | Week 07 notes | `shared/meeting-notes/2026-10-19-week07-meeting.md` |
+| Week 08 notes | `shared/meeting-notes/2026-11-04-week08-meeting.md` |
 | Meeting PDFs | `course/meeting-notes/` (Pages) |
 | Student work | `student/` |
 | IRB usability drafts | `irb-usability-2026/` |
@@ -81,6 +83,11 @@ This week: Week 07 — stabilize review + polish exam prototype; milestone human
 ---
 
 ## Weekly log (newest first)
+
+### 2026-11-04 · Week 08 on course site
+
+- Studio Week 08 rewritten from held meeting (eval baselines A/B/C · four dimensions · GDD-first · system viz · midterm for 沈老师). Syllabus “Mixed initiative” deferred.
+- Note: `shared/meeting-notes/2026-11-04-week08-meeting.md`. PDF: `course/meeting-notes/2026-11-04-week08-meeting.pdf`.
 
 ### 2026-10-19 · Meeting PDFs on course site
 

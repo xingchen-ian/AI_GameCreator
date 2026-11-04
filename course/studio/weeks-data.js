@@ -532,34 +532,82 @@ window.WEEKS_DATA = [
   },
   {
     id: "08",
-    title: "Mixed initiative",
+    title: "Evaluation baselines · system viz · midterm",
     phase: "Sprint 2",
     phaseKey: "s2",
     agenda: [
-      "8:30–9:15 · MI-CC paper: where both sides act without collapsing agency",
-      "9:15–10:15 · Define agent permissions; spike a suggestion rail",
-      "10:15–11:00 · Acceptance criteria for “suggestion ≠ decision”"
+      "Catch up after midterms; little project update this fortnight",
+      "Agree three evaluation baselines and four scoring dimensions",
+      "Prioritize game-system visualization over node-level Blueprint editing",
+      "Semester goal: tangible demo + basic eval data for 沈老师; papers later"
     ],
+    classNotes: {
+      held: "2026-11-04",
+      problemTitle: "Progress & product stance",
+      decisionsTitle: "Evaluation · system viz",
+      ownersTitle: "Next actions",
+      sources: [
+        {
+          label: "Meeting PDF (download)",
+          href: "../meeting-notes/2026-11-04-week08-meeting.pdf"
+        },
+        {
+          label: "Meeting note in repo",
+          href: "https://github.com/xingchen-ian/AI_GameCreator/blob/main/shared/meeting-notes/2026-11-04-week08-meeting.md"
+        }
+      ],
+      problem: [
+        "Both sides were busy with midterms; project progress was limited this fortnight.",
+        "Next week needs written literature-review materials and a midterm presentation for 沈老师’s course.",
+        "The product is not a pure education system: the core is assisting lived experience → game; education metrics are one evaluation axis only."
+      ],
+      decisions: [
+        "Three baselines: (A) open unstructured AI chat; (B) 21 fixed questions, no AI help (static); (C) this project’s AI-assisted structured question system.",
+        "Four dimensions: GDD quality (completeness, consistency, user-need match); creative exploration (expert + LLM scoring of divergence / trajectory); user agency / ownership (subjective survey — did AI over-dominate?); game-design knowledge transfer (understanding of design logic).",
+        "Prefer GDD as the primary eval artifact (cheaper to check with LLM); runnable-game eval as a later supplement.",
+        "Add game-system visualization (charts + flow) of goals / resources / mechanics / links — doubles as a structured prompt for AI and as a user-facing system map.",
+        "This semester: no node-level Blueprint-like code editing; visualization first; later compare viz vs plain-text GDD generation.",
+        "Xingchen will fold systems-theory content (resources, boundaries, multi-loops) into the question framework."
+      ],
+      owners: [
+        "Josie · this weekend: written plan covering eval details + system-change directions; also clarify 沈老师 final deliverable requirements and sync.",
+        "Xingchen · systems-theory research support for resources / boundaries in the question frame.",
+        "Together · discuss again next week after the written doc."
+      ],
+      notThisWeek: [
+        "Syllabus “Mixed initiative” paper deep-dive (deferred).",
+        "Node-level Blueprint-style code editing this semester.",
+        "Writing formal papers before a tangible demo and basic eval data exist.",
+        "Quotable asides, side chat, and smart-feedback digressions — off the public page."
+      ]
+    },
     readings: [
       {
-        title: "Yannakakis, Liapis & Alexopoulos · Mixed-Initiative Co-Creativity",
-        href: "https://www.um.edu.mt/library/oar/bitstream/123456789/29459/1/Mixed-initiative_co-creativity.pdf",
-        access: "Open PDF",
-        note: "Both sides act; co-creativity vs mere authoring assistance."
+        title: "Week 08 meeting PDF",
+        href: "../meeting-notes/2026-11-04-week08-meeting.pdf",
+        access: "Download",
+        note: "Full smart-minutes export from 2026-11-04."
+      },
+      {
+        title: "Week 08 meeting note",
+        href: "https://github.com/xingchen-ian/AI_GameCreator/blob/main/shared/meeting-notes/2026-11-04-week08-meeting.md",
+        access: "Repo",
+        note: "Public summary of the 2026-11-04 studio."
       }
     ],
     questions: [
-      "Where may the agent act proactively in this UI, and where must it wait?",
-      "How will a designer-user tell a suggestion from a committed blueprint change?",
-      "What would count as the agent fostering creativity rather than filling blanks?"
+      "How will baselines A / B / C be administered so GDD quality and agency can be compared fairly?",
+      "What must the system map show (goals, resources, mechanics, links) so it helps both the user and the AI?",
+      "What does 沈老师’s midterm require that our tangible demo and basic eval data must already cover?"
     ],
     assignment: {
-      summary: "Define where the agent may act in this UI. Build a suggestion-rail spike.",
+      summary: "Write the evaluation + system-change plan this weekend; clarify 沈老师 deliverables; Xingchen supports systems-theory framing for resources / boundaries.",
       deliverables: [
-        "Written permission map for the agent",
-        "Suggestion-rail spike in the running tool"
+        "Josie written plan: three baselines, four dimensions, GDD-first scoring notes, and system-viz change directions",
+        "Short note on 沈老师 final / midterm deliverable requirements",
+        "Xingchen: systems-theory notes (resources, boundaries, multi-loops) for the question framework"
       ],
-      criteria: "Permissions are specific to UI surfaces; suggestions are visually distinct."
+      criteria: "Written plan is specific enough to discuss next week; semester scope stays tangible demo + basic eval data (no Blueprint node editing)."
     }
   },
   {
