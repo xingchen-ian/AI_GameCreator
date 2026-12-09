@@ -781,16 +781,62 @@ window.WEEKS_DATA = [
     phase: "Share",
     phaseKey: "final",
     agenda: [
-      "Research talk",
-      "Stable live demo (+ optional hands-on task)",
-      "Cross-disciplinary discussion",
-      "Final delivery handoff"
+      "What the system does now: build a GDD in conversation, in two stages (brainstorming, then mechanisms)",
+      "Add a core-experience module (MDA Dynamics); widen the technology block",
+      "Prototype path: finish the GDD first, then generate a minimum playable prototype with a manual trigger",
+      "Small user test this week; short literature review; March CHI PLAY"
     ],
-    readings: [],
+    classNotes: {
+      held: "Week 14",
+      problemTitle: "Where the system is",
+      decisionsTitle: "Modules and prototype path",
+      ownersTitle: "Next actions",
+      sources: [
+        {
+          label: "Meeting note in repo",
+          href: "https://github.com/xingchen-ian/AI_GameCreator/blob/main/shared/meeting-notes/week14-meeting.md"
+        }
+      ],
+      problem: [
+        "The system builds game-design content step by step in conversation. The user can add a clear idea by hand, and the session can export a GDD.",
+        "The design process can split into two stages: brainstorming, and turning ideas into mechanisms. Each stage can use a different AI strategy.",
+        "The next check is to test the current system and fix the problems that show up.",
+        "Later, the same agent setup can add a coding agent that generates a playable prototype."
+      ],
+      decisions: [
+        "Add a module for the core experience the designer wants the player to have. This uses the Dynamics idea in MDA. The current four blocks (gameplay, story, technology, aesthetics) do not place this kind of goal well.",
+        "Widen the technology block from device type to 2D or 3D presentation and how the player operates the game.",
+        "Novice designers often know the experience they want the player to have, but do not know which mechanisms connect to that experience.",
+        "Stage 1: generate a GDD from zero. Stage 2: from a complete-enough GDD, generate a minimum playable prototype, then use playtest feedback to revise the design.",
+        "When the design is complete enough, offer a manual button to generate the prototype. The user chooses when.",
+        "Linking dialogue to code in real time is hard and uses many tokens. The current plan is gradual: improve the document, then generate a minimum prototype.",
+        "The prototype is for design iteration, not a finished game.",
+        "Priority now: finish the existing GDD-generation stage. Prototype generation comes after that."
+      ],
+      owners: [
+        "Finish the current GDD-generation features first. Add prototype generation and module changes after that.",
+        "This week: a small user test, starting with friends.",
+        "In spare time: organize related papers into a short literature review that says what this work continues and what is new.",
+        "Follow the March CHI PLAY deadline. The submission can be an EA or an extended abstract. Keep the focus on AI-assisted game design, not a general AI creativity assistant."
+      ],
+      notThisWeek: [
+        "Real-time prototype generation during the conversation.",
+        "The syllabus Week 14 public research workshop. This meeting discussed system iteration, user testing, and the CHI PLAY plan.",
+        "A concern raised in the meeting: if the study only moves an AI creativity-assistant result into game design and reaches a similar conclusion, the contribution may be thin."
+      ]
+    },
+    readings: [
+      {
+        title: "Week 14 meeting note",
+        href: "https://github.com/xingchen-ian/AI_GameCreator/blob/main/shared/meeting-notes/week14-meeting.md",
+        access: "Repo",
+        note: "Public summary of the Week 14 studio. The source minutes did not include a date or a PDF."
+      }
+    ],
     questions: [
-      "What assumption about the blueprint do you most want challenged in the room?",
-      "Where should agent permissions stop, according to a CS guest—and do you agree?",
-      "Whose lived experience becomes legitimate design material in this engine?"
+      "Which player-experience goal should the new core-experience module record, that gameplay, story, technology, and aesthetics do not already hold?",
+      "What completeness check is enough before the manual button offers to generate a minimum playable prototype?",
+      "What does the short literature review need to show, so the March CHI PLAY submission is about AI-assisted game design rather than a general AI creativity assistant?"
     ],
     assignment: {
       summary: "Engine URL/repository; final testing report; slides; stable in-room demo.",

@@ -5,7 +5,7 @@
 > Weekly meeting notes stay in the log at the bottom (newest first).  
 > Long writing goes in `course/`, `blueprint-schema-v0.md`, `student/`, not here.
 
-- **Updated**: 2026-11-05
+- **Updated**: 2026-12-09
 - **Target venue**: **CHI PLAY 2027 WiP**（CfP 未出，截稿/会期 **待核对**）；期刊线 CoDesign 保留
 - **Owners**: Instructor (Xingchen) + Josie — both may edit; keep next steps ≤3
 
@@ -83,6 +83,14 @@ This week: Week 08 — Josie written plan (eval baselines + system viz); clarify
 ---
 
 ## Weekly log (newest first)
+
+### 2026-12-09 · Week 14 on course site
+
+- Studio Week 14 class notes from the held meeting: GDD-in-conversation; add core-experience module (MDA Dynamics); GDD first, then minimum playable prototype on a manual trigger; small user test; March CHI PLAY.
+- Syllabus “Public research workshop” was not the subject of this note.
+- Note: `shared/meeting-notes/week14-meeting.md`. No source PDF in the minutes, so no PDF was added.
+- Left off the public page: test payment, reimbursement, and personal plans.
+
 
 ### 2026-11-04 · Week 08 on course site
 
